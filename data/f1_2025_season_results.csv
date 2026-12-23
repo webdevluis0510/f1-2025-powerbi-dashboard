@@ -1,0 +1,600 @@
+Abbreviation,TeamName,Position,Points,RoundNumber,EventName,SessionType,SessionOrder,CumulativePoints,Teammate,TeammatePosition,HeadToHead,HadRetirement,PairLabel
+NOR,McLaren,1.0,25.0,1,Australian Grand Prix,Race,2,25.0,PIA,9.0,Ahead,False,PIA · 24 races
+VER,Red Bull Racing,2.0,18.0,1,Australian Grand Prix,Race,2,18.0,LAW,15.0,Ahead,True,LAW · 2 races
+RUS,Mercedes,3.0,15.0,1,Australian Grand Prix,Race,2,15.0,ANT,4.0,Ahead,False,ANT · 24 races
+ANT,Mercedes,4.0,12.0,1,Australian Grand Prix,Race,2,12.0,RUS,3.0,Behind,False,RUS · 24 races
+ALB,Williams,5.0,10.0,1,Australian Grand Prix,Race,2,10.0,SAI,18.0,Ahead,True,SAI · 24 races
+STR,Aston Martin,6.0,8.0,1,Australian Grand Prix,Race,2,8.0,ALO,17.0,Ahead,True,ALO · 23 races
+HUL,Kick Sauber,7.0,6.0,1,Australian Grand Prix,Race,2,6.0,BOR,16.0,Ahead,True,BOR · 24 races
+LEC,Ferrari,8.0,4.0,1,Australian Grand Prix,Race,2,4.0,HAM,10.0,Ahead,False,HAM · 24 races
+PIA,McLaren,9.0,2.0,1,Australian Grand Prix,Race,2,2.0,NOR,1.0,Behind,False,NOR · 24 races
+HAM,Ferrari,10.0,1.0,1,Australian Grand Prix,Race,2,1.0,LEC,8.0,Behind,False,LEC · 24 races
+GAS,Alpine,11.0,0.0,1,Australian Grand Prix,Race,2,0.0,DOO,19.0,Ahead,True,DOO · 6 races
+TSU,Racing Bulls,12.0,0.0,1,Australian Grand Prix,Race,2,0.0,HAD,20.0,Ahead,True,HAD · 2 races
+OCO,Haas F1 Team,13.0,0.0,1,Australian Grand Prix,Race,2,0.0,BEA,14.0,Ahead,False,BEA · 24 races
+BEA,Haas F1 Team,14.0,0.0,1,Australian Grand Prix,Race,2,0.0,OCO,13.0,Behind,False,OCO · 24 races
+LAW,Red Bull Racing,15.0,0.0,1,Australian Grand Prix,Race,2,0.0,VER,2.0,Behind,True,VER · 2 races
+BOR,Kick Sauber,16.0,0.0,1,Australian Grand Prix,Race,2,0.0,HUL,7.0,Behind,True,HUL · 24 races
+ALO,Aston Martin,17.0,0.0,1,Australian Grand Prix,Race,2,0.0,STR,6.0,Behind,True,STR · 23 races
+SAI,Williams,18.0,0.0,1,Australian Grand Prix,Race,2,0.0,ALB,5.0,Behind,True,ALB · 24 races
+DOO,Alpine,19.0,0.0,1,Australian Grand Prix,Race,2,0.0,GAS,11.0,Behind,True,GAS · 6 races
+HAD,Racing Bulls,20.0,0.0,1,Australian Grand Prix,Race,2,0.0,TSU,12.0,Behind,True,TSU · 2 races
+HAM,Ferrari,1.0,8.0,2,Chinese Grand Prix,Sprint,1,9.0,LEC,5.0,Sprint,,
+PIA,McLaren,2.0,7.0,2,Chinese Grand Prix,Sprint,1,9.0,NOR,8.0,Sprint,,
+VER,Red Bull Racing,3.0,6.0,2,Chinese Grand Prix,Sprint,1,24.0,LAW,14.0,Sprint,,
+RUS,Mercedes,4.0,5.0,2,Chinese Grand Prix,Sprint,1,20.0,ANT,7.0,Sprint,,
+LEC,Ferrari,5.0,4.0,2,Chinese Grand Prix,Sprint,1,8.0,HAM,1.0,Sprint,,
+TSU,Racing Bulls,6.0,3.0,2,Chinese Grand Prix,Sprint,1,3.0,HAD,13.0,Sprint,,
+ANT,Mercedes,7.0,2.0,2,Chinese Grand Prix,Sprint,1,14.0,RUS,4.0,Sprint,,
+NOR,McLaren,8.0,1.0,2,Chinese Grand Prix,Sprint,1,26.0,PIA,2.0,Sprint,,
+STR,Aston Martin,9.0,0.0,2,Chinese Grand Prix,Sprint,1,8.0,ALO,10.0,Sprint,,
+ALO,Aston Martin,10.0,0.0,2,Chinese Grand Prix,Sprint,1,0.0,STR,9.0,Sprint,,
+ALB,Williams,11.0,0.0,2,Chinese Grand Prix,Sprint,1,10.0,SAI,17.0,Sprint,,
+GAS,Alpine,12.0,0.0,2,Chinese Grand Prix,Sprint,1,0.0,DOO,20.0,Sprint,,
+HAD,Racing Bulls,13.0,0.0,2,Chinese Grand Prix,Sprint,1,0.0,TSU,6.0,Sprint,,
+LAW,Red Bull Racing,14.0,0.0,2,Chinese Grand Prix,Sprint,1,0.0,VER,3.0,Sprint,,
+BEA,Haas F1 Team,15.0,0.0,2,Chinese Grand Prix,Sprint,1,0.0,OCO,16.0,Sprint,,
+OCO,Haas F1 Team,16.0,0.0,2,Chinese Grand Prix,Sprint,1,0.0,BEA,15.0,Sprint,,
+SAI,Williams,17.0,0.0,2,Chinese Grand Prix,Sprint,1,0.0,ALB,11.0,Sprint,,
+BOR,Kick Sauber,18.0,0.0,2,Chinese Grand Prix,Sprint,1,0.0,HUL,19.0,Sprint,,
+HUL,Kick Sauber,19.0,0.0,2,Chinese Grand Prix,Sprint,1,6.0,BOR,18.0,Sprint,,
+DOO,Alpine,20.0,0.0,2,Chinese Grand Prix,Sprint,1,0.0,GAS,12.0,Sprint,,
+PIA,McLaren,1.0,25.0,2,Chinese Grand Prix,Race,2,34.0,NOR,2.0,Ahead,False,NOR · 24 races
+NOR,McLaren,2.0,18.0,2,Chinese Grand Prix,Race,2,44.0,PIA,1.0,Behind,False,PIA · 24 races
+RUS,Mercedes,3.0,15.0,2,Chinese Grand Prix,Race,2,35.0,ANT,6.0,Ahead,False,ANT · 24 races
+VER,Red Bull Racing,4.0,12.0,2,Chinese Grand Prix,Race,2,36.0,LAW,12.0,Ahead,False,LAW · 2 races
+OCO,Haas F1 Team,5.0,10.0,2,Chinese Grand Prix,Race,2,10.0,BEA,8.0,Ahead,False,BEA · 24 races
+ANT,Mercedes,6.0,8.0,2,Chinese Grand Prix,Race,2,22.0,RUS,3.0,Behind,False,RUS · 24 races
+ALB,Williams,7.0,6.0,2,Chinese Grand Prix,Race,2,16.0,SAI,10.0,Ahead,False,SAI · 24 races
+BEA,Haas F1 Team,8.0,4.0,2,Chinese Grand Prix,Race,2,4.0,OCO,5.0,Behind,False,OCO · 24 races
+STR,Aston Martin,9.0,2.0,2,Chinese Grand Prix,Race,2,10.0,ALO,17.0,Ahead,True,ALO · 23 races
+SAI,Williams,10.0,1.0,2,Chinese Grand Prix,Race,2,1.0,ALB,7.0,Behind,False,ALB · 24 races
+HAD,Racing Bulls,11.0,0.0,2,Chinese Grand Prix,Race,2,0.0,TSU,16.0,Ahead,False,TSU · 2 races
+LAW,Red Bull Racing,12.0,0.0,2,Chinese Grand Prix,Race,2,0.0,VER,4.0,Behind,False,VER · 2 races
+DOO,Alpine,13.0,0.0,2,Chinese Grand Prix,Race,2,0.0,GAS,20.0,No contest,False,GAS · 6 races
+BOR,Kick Sauber,14.0,0.0,2,Chinese Grand Prix,Race,2,0.0,HUL,15.0,Ahead,False,HUL · 24 races
+HUL,Kick Sauber,15.0,0.0,2,Chinese Grand Prix,Race,2,6.0,BOR,14.0,Behind,False,BOR · 24 races
+TSU,Racing Bulls,16.0,0.0,2,Chinese Grand Prix,Race,2,3.0,HAD,11.0,Behind,False,HAD · 2 races
+ALO,Aston Martin,17.0,0.0,2,Chinese Grand Prix,Race,2,0.0,STR,9.0,Behind,True,STR · 23 races
+LEC,Ferrari,18.0,0.0,2,Chinese Grand Prix,Race,2,8.0,HAM,19.0,No contest,False,HAM · 24 races
+HAM,Ferrari,19.0,0.0,2,Chinese Grand Prix,Race,2,9.0,LEC,18.0,No contest,False,LEC · 24 races
+GAS,Alpine,20.0,0.0,2,Chinese Grand Prix,Race,2,0.0,DOO,13.0,No contest,False,DOO · 6 races
+VER,Red Bull Racing,1.0,25.0,3,Japanese Grand Prix,Race,2,61.0,TSU,12.0,Ahead,False,TSU · 22 races
+NOR,McLaren,2.0,18.0,3,Japanese Grand Prix,Race,2,62.0,PIA,3.0,Ahead,False,PIA · 24 races
+PIA,McLaren,3.0,15.0,3,Japanese Grand Prix,Race,2,49.0,NOR,2.0,Behind,False,NOR · 24 races
+LEC,Ferrari,4.0,12.0,3,Japanese Grand Prix,Race,2,20.0,HAM,7.0,Ahead,False,HAM · 24 races
+RUS,Mercedes,5.0,10.0,3,Japanese Grand Prix,Race,2,45.0,ANT,6.0,Ahead,False,ANT · 24 races
+ANT,Mercedes,6.0,8.0,3,Japanese Grand Prix,Race,2,30.0,RUS,5.0,Behind,False,RUS · 24 races
+HAM,Ferrari,7.0,6.0,3,Japanese Grand Prix,Race,2,15.0,LEC,4.0,Behind,False,LEC · 24 races
+HAD,Racing Bulls,8.0,4.0,3,Japanese Grand Prix,Race,2,4.0,LAW,17.0,Ahead,False,LAW · 22 races
+ALB,Williams,9.0,2.0,3,Japanese Grand Prix,Race,2,18.0,SAI,14.0,Ahead,False,SAI · 24 races
+BEA,Haas F1 Team,10.0,1.0,3,Japanese Grand Prix,Race,2,5.0,OCO,18.0,Ahead,False,OCO · 24 races
+ALO,Aston Martin,11.0,0.0,3,Japanese Grand Prix,Race,2,0.0,STR,20.0,Ahead,False,STR · 23 races
+TSU,Red Bull Racing,12.0,0.0,3,Japanese Grand Prix,Race,2,3.0,VER,1.0,Behind,False,VER · 22 races
+GAS,Alpine,13.0,0.0,3,Japanese Grand Prix,Race,2,0.0,DOO,15.0,Ahead,False,DOO · 6 races
+SAI,Williams,14.0,0.0,3,Japanese Grand Prix,Race,2,1.0,ALB,9.0,Behind,False,ALB · 24 races
+DOO,Alpine,15.0,0.0,3,Japanese Grand Prix,Race,2,0.0,GAS,13.0,Behind,False,GAS · 6 races
+HUL,Kick Sauber,16.0,0.0,3,Japanese Grand Prix,Race,2,6.0,BOR,19.0,Ahead,False,BOR · 24 races
+LAW,Racing Bulls,17.0,0.0,3,Japanese Grand Prix,Race,2,0.0,HAD,8.0,Behind,False,HAD · 22 races
+OCO,Haas F1 Team,18.0,0.0,3,Japanese Grand Prix,Race,2,10.0,BEA,10.0,Behind,False,BEA · 24 races
+BOR,Kick Sauber,19.0,0.0,3,Japanese Grand Prix,Race,2,0.0,HUL,16.0,Behind,False,HUL · 24 races
+STR,Aston Martin,20.0,0.0,3,Japanese Grand Prix,Race,2,10.0,ALO,11.0,Behind,False,ALO · 23 races
+PIA,McLaren,1.0,25.0,4,Bahrain Grand Prix,Race,2,74.0,NOR,3.0,Ahead,False,NOR · 24 races
+RUS,Mercedes,2.0,18.0,4,Bahrain Grand Prix,Race,2,63.0,ANT,11.0,Ahead,False,ANT · 24 races
+NOR,McLaren,3.0,15.0,4,Bahrain Grand Prix,Race,2,77.0,PIA,1.0,Behind,False,PIA · 24 races
+LEC,Ferrari,4.0,12.0,4,Bahrain Grand Prix,Race,2,32.0,HAM,5.0,Ahead,False,HAM · 24 races
+HAM,Ferrari,5.0,10.0,4,Bahrain Grand Prix,Race,2,25.0,LEC,4.0,Behind,False,LEC · 24 races
+VER,Red Bull Racing,6.0,8.0,4,Bahrain Grand Prix,Race,2,69.0,TSU,9.0,Ahead,False,TSU · 22 races
+GAS,Alpine,7.0,6.0,4,Bahrain Grand Prix,Race,2,6.0,DOO,14.0,Ahead,False,DOO · 6 races
+OCO,Haas F1 Team,8.0,4.0,4,Bahrain Grand Prix,Race,2,14.0,BEA,10.0,Ahead,False,BEA · 24 races
+TSU,Red Bull Racing,9.0,2.0,4,Bahrain Grand Prix,Race,2,5.0,VER,6.0,Behind,False,VER · 22 races
+BEA,Haas F1 Team,10.0,1.0,4,Bahrain Grand Prix,Race,2,6.0,OCO,8.0,Behind,False,OCO · 24 races
+ANT,Mercedes,11.0,0.0,4,Bahrain Grand Prix,Race,2,30.0,RUS,2.0,Behind,False,RUS · 24 races
+ALB,Williams,12.0,0.0,4,Bahrain Grand Prix,Race,2,18.0,SAI,19.0,Ahead,True,SAI · 24 races
+HAD,Racing Bulls,13.0,0.0,4,Bahrain Grand Prix,Race,2,4.0,LAW,16.0,Ahead,False,LAW · 22 races
+DOO,Alpine,14.0,0.0,4,Bahrain Grand Prix,Race,2,0.0,GAS,7.0,Behind,False,GAS · 6 races
+ALO,Aston Martin,15.0,0.0,4,Bahrain Grand Prix,Race,2,0.0,STR,17.0,Ahead,False,STR · 23 races
+LAW,Racing Bulls,16.0,0.0,4,Bahrain Grand Prix,Race,2,0.0,HAD,13.0,Behind,False,HAD · 22 races
+STR,Aston Martin,17.0,0.0,4,Bahrain Grand Prix,Race,2,10.0,ALO,15.0,Behind,False,ALO · 23 races
+BOR,Kick Sauber,18.0,0.0,4,Bahrain Grand Prix,Race,2,0.0,HUL,20.0,No contest,False,HUL · 24 races
+SAI,Williams,19.0,0.0,4,Bahrain Grand Prix,Race,2,1.0,ALB,12.0,Behind,True,ALB · 24 races
+HUL,Kick Sauber,20.0,0.0,4,Bahrain Grand Prix,Race,2,6.0,BOR,18.0,No contest,False,BOR · 24 races
+PIA,McLaren,1.0,25.0,5,Saudi Arabian Grand Prix,Race,2,99.0,NOR,4.0,Ahead,False,NOR · 24 races
+VER,Red Bull Racing,2.0,18.0,5,Saudi Arabian Grand Prix,Race,2,87.0,TSU,19.0,Ahead,True,TSU · 22 races
+LEC,Ferrari,3.0,15.0,5,Saudi Arabian Grand Prix,Race,2,47.0,HAM,7.0,Ahead,False,HAM · 24 races
+NOR,McLaren,4.0,12.0,5,Saudi Arabian Grand Prix,Race,2,89.0,PIA,1.0,Behind,False,PIA · 24 races
+RUS,Mercedes,5.0,10.0,5,Saudi Arabian Grand Prix,Race,2,73.0,ANT,6.0,Ahead,False,ANT · 24 races
+ANT,Mercedes,6.0,8.0,5,Saudi Arabian Grand Prix,Race,2,38.0,RUS,5.0,Behind,False,RUS · 24 races
+HAM,Ferrari,7.0,6.0,5,Saudi Arabian Grand Prix,Race,2,31.0,LEC,3.0,Behind,False,LEC · 24 races
+SAI,Williams,8.0,4.0,5,Saudi Arabian Grand Prix,Race,2,5.0,ALB,9.0,Ahead,False,ALB · 24 races
+ALB,Williams,9.0,2.0,5,Saudi Arabian Grand Prix,Race,2,20.0,SAI,8.0,Behind,False,SAI · 24 races
+HAD,Racing Bulls,10.0,1.0,5,Saudi Arabian Grand Prix,Race,2,5.0,LAW,12.0,Ahead,False,LAW · 22 races
+ALO,Aston Martin,11.0,0.0,5,Saudi Arabian Grand Prix,Race,2,0.0,STR,16.0,Ahead,False,STR · 23 races
+LAW,Racing Bulls,12.0,0.0,5,Saudi Arabian Grand Prix,Race,2,0.0,HAD,10.0,Behind,False,HAD · 22 races
+BEA,Haas F1 Team,13.0,0.0,5,Saudi Arabian Grand Prix,Race,2,6.0,OCO,14.0,Ahead,False,OCO · 24 races
+OCO,Haas F1 Team,14.0,0.0,5,Saudi Arabian Grand Prix,Race,2,14.0,BEA,13.0,Behind,False,BEA · 24 races
+HUL,Kick Sauber,15.0,0.0,5,Saudi Arabian Grand Prix,Race,2,6.0,BOR,18.0,Ahead,False,BOR · 24 races
+STR,Aston Martin,16.0,0.0,5,Saudi Arabian Grand Prix,Race,2,10.0,ALO,11.0,Behind,False,ALO · 23 races
+DOO,Alpine,17.0,0.0,5,Saudi Arabian Grand Prix,Race,2,0.0,GAS,20.0,Ahead,True,GAS · 6 races
+BOR,Kick Sauber,18.0,0.0,5,Saudi Arabian Grand Prix,Race,2,0.0,HUL,15.0,Behind,False,HUL · 24 races
+TSU,Red Bull Racing,19.0,0.0,5,Saudi Arabian Grand Prix,Race,2,5.0,VER,2.0,Behind,True,VER · 22 races
+GAS,Alpine,20.0,0.0,5,Saudi Arabian Grand Prix,Race,2,6.0,DOO,17.0,Behind,True,DOO · 6 races
+NOR,McLaren,1.0,8.0,6,Miami Grand Prix,Sprint,1,97.0,PIA,2.0,Sprint,,
+PIA,McLaren,2.0,7.0,6,Miami Grand Prix,Sprint,1,106.0,NOR,1.0,Sprint,,
+HAM,Ferrari,3.0,6.0,6,Miami Grand Prix,Sprint,1,37.0,LEC,20.0,Sprint,,
+RUS,Mercedes,4.0,5.0,6,Miami Grand Prix,Sprint,1,78.0,ANT,7.0,Sprint,,
+STR,Aston Martin,5.0,4.0,6,Miami Grand Prix,Sprint,1,14.0,ALO,18.0,Sprint,,
+TSU,Red Bull Racing,6.0,3.0,6,Miami Grand Prix,Sprint,1,8.0,VER,17.0,Sprint,,
+ANT,Mercedes,7.0,2.0,6,Miami Grand Prix,Sprint,1,40.0,RUS,4.0,Sprint,,
+GAS,Alpine,8.0,1.0,6,Miami Grand Prix,Sprint,1,7.0,DOO,16.0,Sprint,,
+HUL,Kick Sauber,9.0,0.0,6,Miami Grand Prix,Sprint,1,6.0,BOR,15.0,Sprint,,
+HAD,Racing Bulls,10.0,0.0,6,Miami Grand Prix,Sprint,1,5.0,LAW,13.0,Sprint,,
+ALB,Williams,11.0,0.0,6,Miami Grand Prix,Sprint,1,20.0,SAI,19.0,Sprint,,
+OCO,Haas F1 Team,12.0,0.0,6,Miami Grand Prix,Sprint,1,14.0,BEA,14.0,Sprint,,
+LAW,Racing Bulls,13.0,0.0,6,Miami Grand Prix,Sprint,1,0.0,HAD,10.0,Sprint,,
+BEA,Haas F1 Team,14.0,0.0,6,Miami Grand Prix,Sprint,1,6.0,OCO,12.0,Sprint,,
+BOR,Kick Sauber,15.0,0.0,6,Miami Grand Prix,Sprint,1,0.0,HUL,9.0,Sprint,,
+DOO,Alpine,16.0,0.0,6,Miami Grand Prix,Sprint,1,0.0,GAS,8.0,Sprint,,
+VER,Red Bull Racing,17.0,0.0,6,Miami Grand Prix,Sprint,1,87.0,TSU,6.0,Sprint,,
+ALO,Aston Martin,18.0,0.0,6,Miami Grand Prix,Sprint,1,0.0,STR,5.0,Sprint,,
+SAI,Williams,19.0,0.0,6,Miami Grand Prix,Sprint,1,5.0,ALB,11.0,Sprint,,
+LEC,Ferrari,20.0,0.0,6,Miami Grand Prix,Sprint,1,47.0,HAM,3.0,Sprint,,
+PIA,McLaren,1.0,25.0,6,Miami Grand Prix,Race,2,131.0,NOR,2.0,Ahead,False,NOR · 24 races
+NOR,McLaren,2.0,18.0,6,Miami Grand Prix,Race,2,115.0,PIA,1.0,Behind,False,PIA · 24 races
+RUS,Mercedes,3.0,15.0,6,Miami Grand Prix,Race,2,93.0,ANT,6.0,Ahead,False,ANT · 24 races
+VER,Red Bull Racing,4.0,12.0,6,Miami Grand Prix,Race,2,99.0,TSU,10.0,Ahead,False,TSU · 22 races
+ALB,Williams,5.0,10.0,6,Miami Grand Prix,Race,2,30.0,SAI,9.0,Ahead,False,SAI · 24 races
+ANT,Mercedes,6.0,8.0,6,Miami Grand Prix,Race,2,48.0,RUS,3.0,Behind,False,RUS · 24 races
+LEC,Ferrari,7.0,6.0,6,Miami Grand Prix,Race,2,53.0,HAM,8.0,Ahead,False,HAM · 24 races
+HAM,Ferrari,8.0,4.0,6,Miami Grand Prix,Race,2,41.0,LEC,7.0,Behind,False,LEC · 24 races
+SAI,Williams,9.0,2.0,6,Miami Grand Prix,Race,2,7.0,ALB,5.0,Behind,False,ALB · 24 races
+TSU,Red Bull Racing,10.0,1.0,6,Miami Grand Prix,Race,2,9.0,VER,4.0,Behind,False,VER · 22 races
+HAD,Racing Bulls,11.0,0.0,6,Miami Grand Prix,Race,2,5.0,LAW,17.0,Ahead,True,LAW · 22 races
+OCO,Haas F1 Team,12.0,0.0,6,Miami Grand Prix,Race,2,14.0,BEA,19.0,Ahead,True,BEA · 24 races
+GAS,Alpine,13.0,0.0,6,Miami Grand Prix,Race,2,7.0,DOO,20.0,Ahead,True,DOO · 6 races
+HUL,Kick Sauber,14.0,0.0,6,Miami Grand Prix,Race,2,6.0,BOR,18.0,Ahead,True,BOR · 24 races
+ALO,Aston Martin,15.0,0.0,6,Miami Grand Prix,Race,2,0.0,STR,16.0,Ahead,False,STR · 23 races
+STR,Aston Martin,16.0,0.0,6,Miami Grand Prix,Race,2,14.0,ALO,15.0,Behind,False,ALO · 23 races
+LAW,Racing Bulls,17.0,0.0,6,Miami Grand Prix,Race,2,0.0,HAD,11.0,Behind,True,HAD · 22 races
+BOR,Kick Sauber,18.0,0.0,6,Miami Grand Prix,Race,2,0.0,HUL,14.0,Behind,True,HUL · 24 races
+BEA,Haas F1 Team,19.0,0.0,6,Miami Grand Prix,Race,2,6.0,OCO,12.0,Behind,True,OCO · 24 races
+DOO,Alpine,20.0,0.0,6,Miami Grand Prix,Race,2,0.0,GAS,13.0,Behind,True,GAS · 6 races
+VER,Red Bull Racing,1.0,25.0,7,Emilia Romagna Grand Prix,Race,2,124.0,TSU,10.0,Ahead,False,TSU · 22 races
+NOR,McLaren,2.0,18.0,7,Emilia Romagna Grand Prix,Race,2,133.0,PIA,3.0,Ahead,False,PIA · 24 races
+PIA,McLaren,3.0,15.0,7,Emilia Romagna Grand Prix,Race,2,146.0,NOR,2.0,Behind,False,NOR · 24 races
+HAM,Ferrari,4.0,12.0,7,Emilia Romagna Grand Prix,Race,2,53.0,LEC,6.0,Ahead,False,LEC · 24 races
+ALB,Williams,5.0,10.0,7,Emilia Romagna Grand Prix,Race,2,40.0,SAI,8.0,Ahead,False,SAI · 24 races
+LEC,Ferrari,6.0,8.0,7,Emilia Romagna Grand Prix,Race,2,61.0,HAM,4.0,Behind,False,HAM · 24 races
+RUS,Mercedes,7.0,6.0,7,Emilia Romagna Grand Prix,Race,2,99.0,ANT,19.0,Ahead,True,ANT · 24 races
+SAI,Williams,8.0,4.0,7,Emilia Romagna Grand Prix,Race,2,11.0,ALB,5.0,Behind,False,ALB · 24 races
+HAD,Racing Bulls,9.0,2.0,7,Emilia Romagna Grand Prix,Race,2,7.0,LAW,14.0,Ahead,False,LAW · 22 races
+TSU,Red Bull Racing,10.0,1.0,7,Emilia Romagna Grand Prix,Race,2,10.0,VER,1.0,Behind,False,VER · 22 races
+ALO,Aston Martin,11.0,0.0,7,Emilia Romagna Grand Prix,Race,2,0.0,STR,15.0,Ahead,False,STR · 23 races
+HUL,Kick Sauber,12.0,0.0,7,Emilia Romagna Grand Prix,Race,2,6.0,BOR,18.0,Ahead,False,BOR · 24 races
+GAS,Alpine,13.0,0.0,7,Emilia Romagna Grand Prix,Race,2,7.0,COL,16.0,Ahead,False,COL · 18 races
+LAW,Racing Bulls,14.0,0.0,7,Emilia Romagna Grand Prix,Race,2,0.0,HAD,9.0,Behind,False,HAD · 22 races
+STR,Aston Martin,15.0,0.0,7,Emilia Romagna Grand Prix,Race,2,14.0,ALO,11.0,Behind,False,ALO · 23 races
+COL,Alpine,16.0,0.0,7,Emilia Romagna Grand Prix,Race,2,0.0,GAS,13.0,Behind,False,GAS · 18 races
+BEA,Haas F1 Team,17.0,0.0,7,Emilia Romagna Grand Prix,Race,2,6.0,OCO,20.0,Ahead,True,OCO · 24 races
+BOR,Kick Sauber,18.0,0.0,7,Emilia Romagna Grand Prix,Race,2,0.0,HUL,12.0,Behind,False,HUL · 24 races
+ANT,Mercedes,19.0,0.0,7,Emilia Romagna Grand Prix,Race,2,48.0,RUS,7.0,Behind,True,RUS · 24 races
+OCO,Haas F1 Team,20.0,0.0,7,Emilia Romagna Grand Prix,Race,2,14.0,BEA,17.0,Behind,True,BEA · 24 races
+NOR,McLaren,1.0,25.0,8,Monaco Grand Prix,Race,2,158.0,PIA,3.0,Ahead,False,PIA · 24 races
+LEC,Ferrari,2.0,18.0,8,Monaco Grand Prix,Race,2,79.0,HAM,5.0,Ahead,False,HAM · 24 races
+PIA,McLaren,3.0,15.0,8,Monaco Grand Prix,Race,2,161.0,NOR,1.0,Behind,False,NOR · 24 races
+VER,Red Bull Racing,4.0,12.0,8,Monaco Grand Prix,Race,2,136.0,TSU,17.0,Ahead,False,TSU · 22 races
+HAM,Ferrari,5.0,10.0,8,Monaco Grand Prix,Race,2,63.0,LEC,2.0,Behind,False,LEC · 24 races
+HAD,Racing Bulls,6.0,8.0,8,Monaco Grand Prix,Race,2,15.0,LAW,8.0,Ahead,False,LAW · 22 races
+OCO,Haas F1 Team,7.0,6.0,8,Monaco Grand Prix,Race,2,20.0,BEA,12.0,Ahead,False,BEA · 24 races
+LAW,Racing Bulls,8.0,4.0,8,Monaco Grand Prix,Race,2,4.0,HAD,6.0,Behind,False,HAD · 22 races
+ALB,Williams,9.0,2.0,8,Monaco Grand Prix,Race,2,42.0,SAI,10.0,Ahead,False,SAI · 24 races
+SAI,Williams,10.0,1.0,8,Monaco Grand Prix,Race,2,12.0,ALB,9.0,Behind,False,ALB · 24 races
+RUS,Mercedes,11.0,0.0,8,Monaco Grand Prix,Race,2,99.0,ANT,18.0,Ahead,False,ANT · 24 races
+BEA,Haas F1 Team,12.0,0.0,8,Monaco Grand Prix,Race,2,6.0,OCO,7.0,Behind,False,OCO · 24 races
+COL,Alpine,13.0,0.0,8,Monaco Grand Prix,Race,2,0.0,GAS,20.0,Ahead,True,GAS · 18 races
+BOR,Kick Sauber,14.0,0.0,8,Monaco Grand Prix,Race,2,0.0,HUL,16.0,Ahead,False,HUL · 24 races
+STR,Aston Martin,15.0,0.0,8,Monaco Grand Prix,Race,2,14.0,ALO,19.0,Ahead,True,ALO · 23 races
+HUL,Kick Sauber,16.0,0.0,8,Monaco Grand Prix,Race,2,6.0,BOR,14.0,Behind,False,BOR · 24 races
+TSU,Red Bull Racing,17.0,0.0,8,Monaco Grand Prix,Race,2,10.0,VER,4.0,Behind,False,VER · 22 races
+ANT,Mercedes,18.0,0.0,8,Monaco Grand Prix,Race,2,48.0,RUS,11.0,Behind,False,RUS · 24 races
+ALO,Aston Martin,19.0,0.0,8,Monaco Grand Prix,Race,2,0.0,STR,15.0,Behind,True,STR · 23 races
+GAS,Alpine,20.0,0.0,8,Monaco Grand Prix,Race,2,7.0,COL,13.0,Behind,True,COL · 18 races
+PIA,McLaren,1.0,25.0,9,Spanish Grand Prix,Race,2,186.0,NOR,2.0,Ahead,False,NOR · 24 races
+NOR,McLaren,2.0,18.0,9,Spanish Grand Prix,Race,2,176.0,PIA,1.0,Behind,False,PIA · 24 races
+LEC,Ferrari,3.0,15.0,9,Spanish Grand Prix,Race,2,94.0,HAM,6.0,Ahead,False,HAM · 24 races
+RUS,Mercedes,4.0,12.0,9,Spanish Grand Prix,Race,2,111.0,ANT,18.0,Ahead,True,ANT · 24 races
+HUL,Kick Sauber,5.0,10.0,9,Spanish Grand Prix,Race,2,16.0,BOR,12.0,Ahead,False,BOR · 24 races
+HAM,Ferrari,6.0,8.0,9,Spanish Grand Prix,Race,2,71.0,LEC,3.0,Behind,False,LEC · 24 races
+HAD,Racing Bulls,7.0,6.0,9,Spanish Grand Prix,Race,2,21.0,LAW,11.0,Ahead,False,LAW · 22 races
+GAS,Alpine,8.0,4.0,9,Spanish Grand Prix,Race,2,11.0,COL,15.0,Ahead,False,COL · 18 races
+ALO,Aston Martin,9.0,2.0,9,Spanish Grand Prix,Race,2,2.0,,,No teammate,,
+VER,Red Bull Racing,10.0,1.0,9,Spanish Grand Prix,Race,2,137.0,TSU,13.0,Ahead,False,TSU · 22 races
+LAW,Racing Bulls,11.0,0.0,9,Spanish Grand Prix,Race,2,4.0,HAD,7.0,Behind,False,HAD · 22 races
+BOR,Kick Sauber,12.0,0.0,9,Spanish Grand Prix,Race,2,0.0,HUL,5.0,Behind,False,HUL · 24 races
+TSU,Red Bull Racing,13.0,0.0,9,Spanish Grand Prix,Race,2,10.0,VER,10.0,Behind,False,VER · 22 races
+SAI,Williams,14.0,0.0,9,Spanish Grand Prix,Race,2,12.0,ALB,19.0,Ahead,True,ALB · 24 races
+COL,Alpine,15.0,0.0,9,Spanish Grand Prix,Race,2,0.0,GAS,8.0,Behind,False,GAS · 18 races
+OCO,Haas F1 Team,16.0,0.0,9,Spanish Grand Prix,Race,2,20.0,BEA,17.0,Ahead,False,BEA · 24 races
+BEA,Haas F1 Team,17.0,0.0,9,Spanish Grand Prix,Race,2,6.0,OCO,16.0,Behind,False,OCO · 24 races
+ANT,Mercedes,18.0,0.0,9,Spanish Grand Prix,Race,2,48.0,RUS,4.0,Behind,True,RUS · 24 races
+ALB,Williams,19.0,0.0,9,Spanish Grand Prix,Race,2,42.0,SAI,14.0,Behind,True,SAI · 24 races
+RUS,Mercedes,1.0,25.0,10,Canadian Grand Prix,Race,2,136.0,ANT,3.0,Ahead,False,ANT · 24 races
+VER,Red Bull Racing,2.0,18.0,10,Canadian Grand Prix,Race,2,155.0,TSU,12.0,Ahead,False,TSU · 22 races
+ANT,Mercedes,3.0,15.0,10,Canadian Grand Prix,Race,2,63.0,RUS,1.0,Behind,False,RUS · 24 races
+PIA,McLaren,4.0,12.0,10,Canadian Grand Prix,Race,2,198.0,NOR,18.0,Ahead,True,NOR · 24 races
+LEC,Ferrari,5.0,10.0,10,Canadian Grand Prix,Race,2,104.0,HAM,6.0,Ahead,False,HAM · 24 races
+HAM,Ferrari,6.0,8.0,10,Canadian Grand Prix,Race,2,79.0,LEC,5.0,Behind,False,LEC · 24 races
+ALO,Aston Martin,7.0,6.0,10,Canadian Grand Prix,Race,2,8.0,STR,17.0,Ahead,False,STR · 23 races
+HUL,Kick Sauber,8.0,4.0,10,Canadian Grand Prix,Race,2,20.0,BOR,14.0,Ahead,False,BOR · 24 races
+OCO,Haas F1 Team,9.0,2.0,10,Canadian Grand Prix,Race,2,22.0,BEA,11.0,Ahead,False,BEA · 24 races
+SAI,Williams,10.0,1.0,10,Canadian Grand Prix,Race,2,13.0,ALB,20.0,Ahead,True,ALB · 24 races
+BEA,Haas F1 Team,11.0,0.0,10,Canadian Grand Prix,Race,2,6.0,OCO,9.0,Behind,False,OCO · 24 races
+TSU,Red Bull Racing,12.0,0.0,10,Canadian Grand Prix,Race,2,10.0,VER,2.0,Behind,False,VER · 22 races
+COL,Alpine,13.0,0.0,10,Canadian Grand Prix,Race,2,0.0,GAS,15.0,Ahead,False,GAS · 18 races
+BOR,Kick Sauber,14.0,0.0,10,Canadian Grand Prix,Race,2,0.0,HUL,8.0,Behind,False,HUL · 24 races
+GAS,Alpine,15.0,0.0,10,Canadian Grand Prix,Race,2,11.0,COL,13.0,Behind,False,COL · 18 races
+HAD,Racing Bulls,16.0,0.0,10,Canadian Grand Prix,Race,2,21.0,LAW,19.0,Ahead,True,LAW · 22 races
+STR,Aston Martin,17.0,0.0,10,Canadian Grand Prix,Race,2,14.0,ALO,7.0,Behind,False,ALO · 23 races
+NOR,McLaren,18.0,0.0,10,Canadian Grand Prix,Race,2,176.0,PIA,4.0,Behind,True,PIA · 24 races
+LAW,Racing Bulls,19.0,0.0,10,Canadian Grand Prix,Race,2,4.0,HAD,16.0,Behind,True,HAD · 22 races
+ALB,Williams,20.0,0.0,10,Canadian Grand Prix,Race,2,42.0,SAI,10.0,Behind,True,SAI · 24 races
+NOR,McLaren,1.0,25.0,11,Austrian Grand Prix,Race,2,201.0,PIA,2.0,Ahead,False,PIA · 24 races
+PIA,McLaren,2.0,18.0,11,Austrian Grand Prix,Race,2,216.0,NOR,1.0,Behind,False,NOR · 24 races
+LEC,Ferrari,3.0,15.0,11,Austrian Grand Prix,Race,2,119.0,HAM,4.0,Ahead,False,HAM · 24 races
+HAM,Ferrari,4.0,12.0,11,Austrian Grand Prix,Race,2,91.0,LEC,3.0,Behind,False,LEC · 24 races
+RUS,Mercedes,5.0,10.0,11,Austrian Grand Prix,Race,2,146.0,ANT,19.0,Ahead,True,ANT · 24 races
+LAW,Racing Bulls,6.0,8.0,11,Austrian Grand Prix,Race,2,12.0,HAD,12.0,Ahead,False,HAD · 22 races
+ALO,Aston Martin,7.0,6.0,11,Austrian Grand Prix,Race,2,14.0,STR,14.0,Ahead,False,STR · 23 races
+BOR,Kick Sauber,8.0,4.0,11,Austrian Grand Prix,Race,2,4.0,HUL,9.0,Ahead,False,HUL · 24 races
+HUL,Kick Sauber,9.0,2.0,11,Austrian Grand Prix,Race,2,22.0,BOR,8.0,Behind,False,BOR · 24 races
+OCO,Haas F1 Team,10.0,1.0,11,Austrian Grand Prix,Race,2,23.0,BEA,11.0,Ahead,False,BEA · 24 races
+BEA,Haas F1 Team,11.0,0.0,11,Austrian Grand Prix,Race,2,6.0,OCO,10.0,Behind,False,OCO · 24 races
+HAD,Racing Bulls,12.0,0.0,11,Austrian Grand Prix,Race,2,21.0,LAW,6.0,Behind,False,LAW · 22 races
+GAS,Alpine,13.0,0.0,11,Austrian Grand Prix,Race,2,11.0,COL,15.0,Ahead,False,COL · 18 races
+STR,Aston Martin,14.0,0.0,11,Austrian Grand Prix,Race,2,14.0,ALO,7.0,Behind,False,ALO · 23 races
+COL,Alpine,15.0,0.0,11,Austrian Grand Prix,Race,2,0.0,GAS,13.0,Behind,False,GAS · 18 races
+TSU,Red Bull Racing,16.0,0.0,11,Austrian Grand Prix,Race,2,10.0,VER,18.0,Ahead,True,VER · 22 races
+ALB,Williams,17.0,0.0,11,Austrian Grand Prix,Race,2,42.0,SAI,20.0,No contest,True,SAI · 24 races
+VER,Red Bull Racing,18.0,0.0,11,Austrian Grand Prix,Race,2,155.0,TSU,16.0,Behind,True,TSU · 22 races
+ANT,Mercedes,19.0,0.0,11,Austrian Grand Prix,Race,2,63.0,RUS,5.0,Behind,True,RUS · 24 races
+SAI,Williams,20.0,0.0,11,Austrian Grand Prix,Race,2,13.0,ALB,17.0,No contest,True,ALB · 24 races
+NOR,McLaren,1.0,25.0,12,British Grand Prix,Race,2,226.0,PIA,2.0,Ahead,False,PIA · 24 races
+PIA,McLaren,2.0,18.0,12,British Grand Prix,Race,2,234.0,NOR,1.0,Behind,False,NOR · 24 races
+HUL,Kick Sauber,3.0,15.0,12,British Grand Prix,Race,2,37.0,BOR,18.0,Ahead,True,BOR · 24 races
+HAM,Ferrari,4.0,12.0,12,British Grand Prix,Race,2,103.0,LEC,14.0,Ahead,False,LEC · 24 races
+VER,Red Bull Racing,5.0,10.0,12,British Grand Prix,Race,2,165.0,TSU,15.0,Ahead,False,TSU · 22 races
+GAS,Alpine,6.0,8.0,12,British Grand Prix,Race,2,19.0,COL,20.0,No contest,False,COL · 18 races
+STR,Aston Martin,7.0,6.0,12,British Grand Prix,Race,2,20.0,ALO,9.0,Ahead,False,ALO · 23 races
+ALB,Williams,8.0,4.0,12,British Grand Prix,Race,2,46.0,SAI,12.0,Ahead,False,SAI · 24 races
+ALO,Aston Martin,9.0,2.0,12,British Grand Prix,Race,2,16.0,STR,7.0,Behind,False,STR · 23 races
+RUS,Mercedes,10.0,1.0,12,British Grand Prix,Race,2,147.0,ANT,16.0,Ahead,True,ANT · 24 races
+BEA,Haas F1 Team,11.0,0.0,12,British Grand Prix,Race,2,6.0,OCO,13.0,Ahead,False,OCO · 24 races
+SAI,Williams,12.0,0.0,12,British Grand Prix,Race,2,13.0,ALB,8.0,Behind,False,ALB · 24 races
+OCO,Haas F1 Team,13.0,0.0,12,British Grand Prix,Race,2,23.0,BEA,11.0,Behind,False,BEA · 24 races
+LEC,Ferrari,14.0,0.0,12,British Grand Prix,Race,2,119.0,HAM,4.0,Behind,False,HAM · 24 races
+TSU,Red Bull Racing,15.0,0.0,12,British Grand Prix,Race,2,10.0,VER,5.0,Behind,False,VER · 22 races
+ANT,Mercedes,16.0,0.0,12,British Grand Prix,Race,2,63.0,RUS,10.0,Behind,True,RUS · 24 races
+HAD,Racing Bulls,17.0,0.0,12,British Grand Prix,Race,2,21.0,LAW,19.0,No contest,True,LAW · 22 races
+BOR,Kick Sauber,18.0,0.0,12,British Grand Prix,Race,2,4.0,HUL,3.0,Behind,True,HUL · 24 races
+LAW,Racing Bulls,19.0,0.0,12,British Grand Prix,Race,2,12.0,HAD,17.0,No contest,True,HAD · 22 races
+COL,Alpine,20.0,0.0,12,British Grand Prix,Race,2,0.0,GAS,6.0,No contest,False,GAS · 18 races
+VER,Red Bull Racing,1.0,8.0,13,Belgian Grand Prix,Sprint,1,173.0,TSU,11.0,Sprint,,
+PIA,McLaren,2.0,7.0,13,Belgian Grand Prix,Sprint,1,241.0,NOR,3.0,Sprint,,
+NOR,McLaren,3.0,6.0,13,Belgian Grand Prix,Sprint,1,232.0,PIA,2.0,Sprint,,
+LEC,Ferrari,4.0,5.0,13,Belgian Grand Prix,Sprint,1,124.0,HAM,15.0,Sprint,,
+OCO,Haas F1 Team,5.0,4.0,13,Belgian Grand Prix,Sprint,1,27.0,BEA,7.0,Sprint,,
+SAI,Williams,6.0,3.0,13,Belgian Grand Prix,Sprint,1,16.0,ALB,16.0,Sprint,,
+BEA,Haas F1 Team,7.0,2.0,13,Belgian Grand Prix,Sprint,1,8.0,OCO,5.0,Sprint,,
+HAD,Racing Bulls,8.0,1.0,13,Belgian Grand Prix,Sprint,1,22.0,LAW,10.0,Sprint,,
+BOR,Kick Sauber,9.0,0.0,13,Belgian Grand Prix,Sprint,1,4.0,HUL,18.0,Sprint,,
+LAW,Racing Bulls,10.0,0.0,13,Belgian Grand Prix,Sprint,1,12.0,HAD,8.0,Sprint,,
+TSU,Red Bull Racing,11.0,0.0,13,Belgian Grand Prix,Sprint,1,10.0,VER,1.0,Sprint,,
+RUS,Mercedes,12.0,0.0,13,Belgian Grand Prix,Sprint,1,147.0,ANT,17.0,Sprint,,
+STR,Aston Martin,13.0,0.0,13,Belgian Grand Prix,Sprint,1,20.0,ALO,14.0,Sprint,,
+ALO,Aston Martin,14.0,0.0,13,Belgian Grand Prix,Sprint,1,16.0,STR,13.0,Sprint,,
+HAM,Ferrari,15.0,0.0,13,Belgian Grand Prix,Sprint,1,103.0,LEC,4.0,Sprint,,
+ALB,Williams,16.0,0.0,13,Belgian Grand Prix,Sprint,1,46.0,SAI,6.0,Sprint,,
+ANT,Mercedes,17.0,0.0,13,Belgian Grand Prix,Sprint,1,63.0,RUS,12.0,Sprint,,
+HUL,Kick Sauber,18.0,0.0,13,Belgian Grand Prix,Sprint,1,37.0,BOR,9.0,Sprint,,
+COL,Alpine,19.0,0.0,13,Belgian Grand Prix,Sprint,1,0.0,GAS,20.0,Sprint,,
+GAS,Alpine,20.0,0.0,13,Belgian Grand Prix,Sprint,1,19.0,COL,19.0,Sprint,,
+PIA,McLaren,1.0,25.0,13,Belgian Grand Prix,Race,2,266.0,NOR,2.0,Ahead,False,NOR · 24 races
+NOR,McLaren,2.0,18.0,13,Belgian Grand Prix,Race,2,250.0,PIA,1.0,Behind,False,PIA · 24 races
+LEC,Ferrari,3.0,15.0,13,Belgian Grand Prix,Race,2,139.0,HAM,7.0,Ahead,False,HAM · 24 races
+VER,Red Bull Racing,4.0,12.0,13,Belgian Grand Prix,Race,2,185.0,TSU,13.0,Ahead,False,TSU · 22 races
+RUS,Mercedes,5.0,10.0,13,Belgian Grand Prix,Race,2,157.0,ANT,16.0,Ahead,False,ANT · 24 races
+ALB,Williams,6.0,8.0,13,Belgian Grand Prix,Race,2,54.0,SAI,18.0,Ahead,False,SAI · 24 races
+HAM,Ferrari,7.0,6.0,13,Belgian Grand Prix,Race,2,109.0,LEC,3.0,Behind,False,LEC · 24 races
+LAW,Racing Bulls,8.0,4.0,13,Belgian Grand Prix,Race,2,16.0,HAD,20.0,Ahead,False,HAD · 22 races
+BOR,Kick Sauber,9.0,2.0,13,Belgian Grand Prix,Race,2,6.0,HUL,12.0,Ahead,False,HUL · 24 races
+GAS,Alpine,10.0,1.0,13,Belgian Grand Prix,Race,2,20.0,COL,19.0,Ahead,False,COL · 18 races
+BEA,Haas F1 Team,11.0,0.0,13,Belgian Grand Prix,Race,2,8.0,OCO,15.0,Ahead,False,OCO · 24 races
+HUL,Kick Sauber,12.0,0.0,13,Belgian Grand Prix,Race,2,37.0,BOR,9.0,Behind,False,BOR · 24 races
+TSU,Red Bull Racing,13.0,0.0,13,Belgian Grand Prix,Race,2,10.0,VER,4.0,Behind,False,VER · 22 races
+STR,Aston Martin,14.0,0.0,13,Belgian Grand Prix,Race,2,20.0,ALO,17.0,Ahead,False,ALO · 23 races
+OCO,Haas F1 Team,15.0,0.0,13,Belgian Grand Prix,Race,2,27.0,BEA,11.0,Behind,False,BEA · 24 races
+ANT,Mercedes,16.0,0.0,13,Belgian Grand Prix,Race,2,63.0,RUS,5.0,Behind,False,RUS · 24 races
+ALO,Aston Martin,17.0,0.0,13,Belgian Grand Prix,Race,2,16.0,STR,14.0,Behind,False,STR · 23 races
+SAI,Williams,18.0,0.0,13,Belgian Grand Prix,Race,2,16.0,ALB,6.0,Behind,False,ALB · 24 races
+COL,Alpine,19.0,0.0,13,Belgian Grand Prix,Race,2,0.0,GAS,10.0,Behind,False,GAS · 18 races
+HAD,Racing Bulls,20.0,0.0,13,Belgian Grand Prix,Race,2,22.0,LAW,8.0,Behind,False,LAW · 22 races
+NOR,McLaren,1.0,25.0,14,Hungarian Grand Prix,Race,2,275.0,PIA,2.0,Ahead,False,PIA · 24 races
+PIA,McLaren,2.0,18.0,14,Hungarian Grand Prix,Race,2,284.0,NOR,1.0,Behind,False,NOR · 24 races
+RUS,Mercedes,3.0,15.0,14,Hungarian Grand Prix,Race,2,172.0,ANT,10.0,Ahead,False,ANT · 24 races
+LEC,Ferrari,4.0,12.0,14,Hungarian Grand Prix,Race,2,151.0,HAM,12.0,Ahead,False,HAM · 24 races
+ALO,Aston Martin,5.0,10.0,14,Hungarian Grand Prix,Race,2,26.0,STR,7.0,Ahead,False,STR · 23 races
+BOR,Kick Sauber,6.0,8.0,14,Hungarian Grand Prix,Race,2,14.0,HUL,13.0,Ahead,False,HUL · 24 races
+STR,Aston Martin,7.0,6.0,14,Hungarian Grand Prix,Race,2,26.0,ALO,5.0,Behind,False,ALO · 23 races
+LAW,Racing Bulls,8.0,4.0,14,Hungarian Grand Prix,Race,2,20.0,HAD,11.0,Ahead,False,HAD · 22 races
+VER,Red Bull Racing,9.0,2.0,14,Hungarian Grand Prix,Race,2,187.0,TSU,17.0,Ahead,False,TSU · 22 races
+ANT,Mercedes,10.0,1.0,14,Hungarian Grand Prix,Race,2,64.0,RUS,3.0,Behind,False,RUS · 24 races
+HAD,Racing Bulls,11.0,0.0,14,Hungarian Grand Prix,Race,2,22.0,LAW,8.0,Behind,False,LAW · 22 races
+HAM,Ferrari,12.0,0.0,14,Hungarian Grand Prix,Race,2,109.0,LEC,4.0,Behind,False,LEC · 24 races
+HUL,Kick Sauber,13.0,0.0,14,Hungarian Grand Prix,Race,2,37.0,BOR,6.0,Behind,False,BOR · 24 races
+SAI,Williams,14.0,0.0,14,Hungarian Grand Prix,Race,2,16.0,ALB,15.0,Ahead,False,ALB · 24 races
+ALB,Williams,15.0,0.0,14,Hungarian Grand Prix,Race,2,54.0,SAI,14.0,Behind,False,SAI · 24 races
+OCO,Haas F1 Team,16.0,0.0,14,Hungarian Grand Prix,Race,2,27.0,BEA,20.0,Ahead,True,BEA · 24 races
+TSU,Red Bull Racing,17.0,0.0,14,Hungarian Grand Prix,Race,2,10.0,VER,9.0,Behind,False,VER · 22 races
+COL,Alpine,18.0,0.0,14,Hungarian Grand Prix,Race,2,0.0,GAS,19.0,Ahead,False,GAS · 18 races
+GAS,Alpine,19.0,0.0,14,Hungarian Grand Prix,Race,2,20.0,COL,18.0,Behind,False,COL · 18 races
+BEA,Haas F1 Team,20.0,0.0,14,Hungarian Grand Prix,Race,2,8.0,OCO,16.0,Behind,True,OCO · 24 races
+PIA,McLaren,1.0,25.0,15,Dutch Grand Prix,Race,2,309.0,NOR,18.0,Ahead,True,NOR · 24 races
+VER,Red Bull Racing,2.0,18.0,15,Dutch Grand Prix,Race,2,205.0,TSU,9.0,Ahead,False,TSU · 22 races
+HAD,Racing Bulls,3.0,15.0,15,Dutch Grand Prix,Race,2,37.0,LAW,12.0,Ahead,False,LAW · 22 races
+RUS,Mercedes,4.0,12.0,15,Dutch Grand Prix,Race,2,184.0,ANT,16.0,Ahead,False,ANT · 24 races
+ALB,Williams,5.0,10.0,15,Dutch Grand Prix,Race,2,64.0,SAI,13.0,Ahead,False,SAI · 24 races
+BEA,Haas F1 Team,6.0,8.0,15,Dutch Grand Prix,Race,2,16.0,OCO,10.0,Ahead,False,OCO · 24 races
+STR,Aston Martin,7.0,6.0,15,Dutch Grand Prix,Race,2,32.0,ALO,8.0,Ahead,False,ALO · 23 races
+ALO,Aston Martin,8.0,4.0,15,Dutch Grand Prix,Race,2,30.0,STR,7.0,Behind,False,STR · 23 races
+TSU,Red Bull Racing,9.0,2.0,15,Dutch Grand Prix,Race,2,12.0,VER,2.0,Behind,False,VER · 22 races
+OCO,Haas F1 Team,10.0,1.0,15,Dutch Grand Prix,Race,2,28.0,BEA,6.0,Behind,False,BEA · 24 races
+COL,Alpine,11.0,0.0,15,Dutch Grand Prix,Race,2,0.0,GAS,17.0,Ahead,False,GAS · 18 races
+LAW,Racing Bulls,12.0,0.0,15,Dutch Grand Prix,Race,2,20.0,HAD,3.0,Behind,False,HAD · 22 races
+SAI,Williams,13.0,0.0,15,Dutch Grand Prix,Race,2,16.0,ALB,5.0,Behind,False,ALB · 24 races
+HUL,Kick Sauber,14.0,0.0,15,Dutch Grand Prix,Race,2,37.0,BOR,15.0,Ahead,False,BOR · 24 races
+BOR,Kick Sauber,15.0,0.0,15,Dutch Grand Prix,Race,2,14.0,HUL,14.0,Behind,False,HUL · 24 races
+ANT,Mercedes,16.0,0.0,15,Dutch Grand Prix,Race,2,64.0,RUS,4.0,Behind,False,RUS · 24 races
+GAS,Alpine,17.0,0.0,15,Dutch Grand Prix,Race,2,20.0,COL,11.0,Behind,False,COL · 18 races
+NOR,McLaren,18.0,0.0,15,Dutch Grand Prix,Race,2,275.0,PIA,1.0,Behind,True,PIA · 24 races
+LEC,Ferrari,19.0,0.0,15,Dutch Grand Prix,Race,2,151.0,HAM,20.0,No contest,True,HAM · 24 races
+HAM,Ferrari,20.0,0.0,15,Dutch Grand Prix,Race,2,109.0,LEC,19.0,No contest,True,LEC · 24 races
+VER,Red Bull Racing,1.0,25.0,16,Italian Grand Prix,Race,2,230.0,TSU,13.0,Ahead,False,TSU · 22 races
+NOR,McLaren,2.0,18.0,16,Italian Grand Prix,Race,2,293.0,PIA,3.0,Ahead,False,PIA · 24 races
+PIA,McLaren,3.0,15.0,16,Italian Grand Prix,Race,2,324.0,NOR,2.0,Behind,False,NOR · 24 races
+LEC,Ferrari,4.0,12.0,16,Italian Grand Prix,Race,2,163.0,HAM,6.0,Ahead,False,HAM · 24 races
+RUS,Mercedes,5.0,10.0,16,Italian Grand Prix,Race,2,194.0,ANT,9.0,Ahead,False,ANT · 24 races
+HAM,Ferrari,6.0,8.0,16,Italian Grand Prix,Race,2,117.0,LEC,4.0,Behind,False,LEC · 24 races
+ALB,Williams,7.0,6.0,16,Italian Grand Prix,Race,2,70.0,SAI,11.0,Ahead,False,SAI · 24 races
+BOR,Kick Sauber,8.0,4.0,16,Italian Grand Prix,Race,2,18.0,HUL,20.0,No contest,False,HUL · 24 races
+ANT,Mercedes,9.0,2.0,16,Italian Grand Prix,Race,2,66.0,RUS,5.0,Behind,False,RUS · 24 races
+HAD,Racing Bulls,10.0,1.0,16,Italian Grand Prix,Race,2,38.0,LAW,14.0,Ahead,False,LAW · 22 races
+SAI,Williams,11.0,0.0,16,Italian Grand Prix,Race,2,16.0,ALB,7.0,Behind,False,ALB · 24 races
+BEA,Haas F1 Team,12.0,0.0,16,Italian Grand Prix,Race,2,16.0,OCO,15.0,Ahead,False,OCO · 24 races
+TSU,Red Bull Racing,13.0,0.0,16,Italian Grand Prix,Race,2,12.0,VER,1.0,Behind,False,VER · 22 races
+LAW,Racing Bulls,14.0,0.0,16,Italian Grand Prix,Race,2,20.0,HAD,10.0,Behind,False,HAD · 22 races
+OCO,Haas F1 Team,15.0,0.0,16,Italian Grand Prix,Race,2,28.0,BEA,12.0,Behind,False,BEA · 24 races
+GAS,Alpine,16.0,0.0,16,Italian Grand Prix,Race,2,20.0,COL,17.0,Ahead,False,COL · 18 races
+COL,Alpine,17.0,0.0,16,Italian Grand Prix,Race,2,0.0,GAS,16.0,Behind,False,GAS · 18 races
+STR,Aston Martin,18.0,0.0,16,Italian Grand Prix,Race,2,32.0,ALO,19.0,Ahead,True,ALO · 23 races
+ALO,Aston Martin,19.0,0.0,16,Italian Grand Prix,Race,2,30.0,STR,18.0,Behind,True,STR · 23 races
+HUL,Kick Sauber,20.0,0.0,16,Italian Grand Prix,Race,2,37.0,BOR,8.0,No contest,False,BOR · 24 races
+VER,Red Bull Racing,1.0,25.0,17,Azerbaijan Grand Prix,Race,2,255.0,TSU,6.0,Ahead,False,TSU · 22 races
+RUS,Mercedes,2.0,18.0,17,Azerbaijan Grand Prix,Race,2,212.0,ANT,4.0,Ahead,False,ANT · 24 races
+SAI,Williams,3.0,15.0,17,Azerbaijan Grand Prix,Race,2,31.0,ALB,13.0,Ahead,False,ALB · 24 races
+ANT,Mercedes,4.0,12.0,17,Azerbaijan Grand Prix,Race,2,78.0,RUS,2.0,Behind,False,RUS · 24 races
+LAW,Racing Bulls,5.0,10.0,17,Azerbaijan Grand Prix,Race,2,30.0,HAD,10.0,Ahead,False,HAD · 22 races
+TSU,Red Bull Racing,6.0,8.0,17,Azerbaijan Grand Prix,Race,2,20.0,VER,1.0,Behind,False,VER · 22 races
+NOR,McLaren,7.0,6.0,17,Azerbaijan Grand Prix,Race,2,299.0,PIA,20.0,Ahead,True,PIA · 24 races
+HAM,Ferrari,8.0,4.0,17,Azerbaijan Grand Prix,Race,2,121.0,LEC,9.0,Ahead,False,LEC · 24 races
+LEC,Ferrari,9.0,2.0,17,Azerbaijan Grand Prix,Race,2,165.0,HAM,8.0,Behind,False,HAM · 24 races
+HAD,Racing Bulls,10.0,1.0,17,Azerbaijan Grand Prix,Race,2,39.0,LAW,5.0,Behind,False,LAW · 22 races
+BOR,Kick Sauber,11.0,0.0,17,Azerbaijan Grand Prix,Race,2,18.0,HUL,16.0,Ahead,False,HUL · 24 races
+BEA,Haas F1 Team,12.0,0.0,17,Azerbaijan Grand Prix,Race,2,16.0,OCO,14.0,Ahead,False,OCO · 24 races
+ALB,Williams,13.0,0.0,17,Azerbaijan Grand Prix,Race,2,70.0,SAI,3.0,Behind,False,SAI · 24 races
+OCO,Haas F1 Team,14.0,0.0,17,Azerbaijan Grand Prix,Race,2,28.0,BEA,12.0,Behind,False,BEA · 24 races
+ALO,Aston Martin,15.0,0.0,17,Azerbaijan Grand Prix,Race,2,30.0,STR,17.0,Ahead,False,STR · 23 races
+HUL,Kick Sauber,16.0,0.0,17,Azerbaijan Grand Prix,Race,2,37.0,BOR,11.0,Behind,False,BOR · 24 races
+STR,Aston Martin,17.0,0.0,17,Azerbaijan Grand Prix,Race,2,32.0,ALO,15.0,Behind,False,ALO · 23 races
+GAS,Alpine,18.0,0.0,17,Azerbaijan Grand Prix,Race,2,20.0,COL,19.0,Ahead,False,COL · 18 races
+COL,Alpine,19.0,0.0,17,Azerbaijan Grand Prix,Race,2,0.0,GAS,18.0,Behind,False,GAS · 18 races
+PIA,McLaren,20.0,0.0,17,Azerbaijan Grand Prix,Race,2,324.0,NOR,7.0,Behind,True,NOR · 24 races
+RUS,Mercedes,1.0,25.0,18,Singapore Grand Prix,Race,2,237.0,ANT,5.0,Ahead,False,ANT · 24 races
+VER,Red Bull Racing,2.0,18.0,18,Singapore Grand Prix,Race,2,273.0,TSU,12.0,Ahead,False,TSU · 22 races
+NOR,McLaren,3.0,15.0,18,Singapore Grand Prix,Race,2,314.0,PIA,4.0,Ahead,False,PIA · 24 races
+PIA,McLaren,4.0,12.0,18,Singapore Grand Prix,Race,2,336.0,NOR,3.0,Behind,False,NOR · 24 races
+ANT,Mercedes,5.0,10.0,18,Singapore Grand Prix,Race,2,88.0,RUS,1.0,Behind,False,RUS · 24 races
+LEC,Ferrari,6.0,8.0,18,Singapore Grand Prix,Race,2,173.0,HAM,8.0,Ahead,False,HAM · 24 races
+ALO,Aston Martin,7.0,6.0,18,Singapore Grand Prix,Race,2,36.0,STR,13.0,Ahead,False,STR · 23 races
+HAM,Ferrari,8.0,4.0,18,Singapore Grand Prix,Race,2,125.0,LEC,6.0,Behind,False,LEC · 24 races
+BEA,Haas F1 Team,9.0,2.0,18,Singapore Grand Prix,Race,2,18.0,OCO,18.0,Ahead,False,OCO · 24 races
+SAI,Williams,10.0,1.0,18,Singapore Grand Prix,Race,2,32.0,ALB,14.0,Ahead,False,ALB · 24 races
+HAD,Racing Bulls,11.0,0.0,18,Singapore Grand Prix,Race,2,39.0,LAW,15.0,Ahead,False,LAW · 22 races
+TSU,Red Bull Racing,12.0,0.0,18,Singapore Grand Prix,Race,2,20.0,VER,2.0,Behind,False,VER · 22 races
+STR,Aston Martin,13.0,0.0,18,Singapore Grand Prix,Race,2,32.0,ALO,7.0,Behind,False,ALO · 23 races
+ALB,Williams,14.0,0.0,18,Singapore Grand Prix,Race,2,70.0,SAI,10.0,Behind,False,SAI · 24 races
+LAW,Racing Bulls,15.0,0.0,18,Singapore Grand Prix,Race,2,30.0,HAD,11.0,Behind,False,HAD · 22 races
+COL,Alpine,16.0,0.0,18,Singapore Grand Prix,Race,2,0.0,GAS,19.0,Ahead,False,GAS · 18 races
+BOR,Kick Sauber,17.0,0.0,18,Singapore Grand Prix,Race,2,18.0,HUL,20.0,Ahead,False,HUL · 24 races
+OCO,Haas F1 Team,18.0,0.0,18,Singapore Grand Prix,Race,2,28.0,BEA,9.0,Behind,False,BEA · 24 races
+GAS,Alpine,19.0,0.0,18,Singapore Grand Prix,Race,2,20.0,COL,16.0,Behind,False,COL · 18 races
+HUL,Kick Sauber,20.0,0.0,18,Singapore Grand Prix,Race,2,37.0,BOR,17.0,Behind,False,BOR · 24 races
+VER,Red Bull Racing,1.0,8.0,19,United States Grand Prix,Sprint,1,281.0,TSU,7.0,Sprint,,
+RUS,Mercedes,2.0,7.0,19,United States Grand Prix,Sprint,1,244.0,ANT,8.0,Sprint,,
+SAI,Williams,3.0,6.0,19,United States Grand Prix,Sprint,1,38.0,ALB,6.0,Sprint,,
+HAM,Ferrari,4.0,5.0,19,United States Grand Prix,Sprint,1,130.0,LEC,5.0,Sprint,,
+LEC,Ferrari,5.0,4.0,19,United States Grand Prix,Sprint,1,177.0,HAM,4.0,Sprint,,
+ALB,Williams,6.0,3.0,19,United States Grand Prix,Sprint,1,73.0,SAI,3.0,Sprint,,
+TSU,Red Bull Racing,7.0,2.0,19,United States Grand Prix,Sprint,1,22.0,VER,1.0,Sprint,,
+ANT,Mercedes,8.0,1.0,19,United States Grand Prix,Sprint,1,89.0,RUS,2.0,Sprint,,
+LAW,Racing Bulls,9.0,0.0,19,United States Grand Prix,Sprint,1,30.0,HAD,12.0,Sprint,,
+GAS,Alpine,10.0,0.0,19,United States Grand Prix,Sprint,1,20.0,COL,14.0,Sprint,,
+BOR,Kick Sauber,11.0,0.0,19,United States Grand Prix,Sprint,1,18.0,HUL,13.0,Sprint,,
+HAD,Racing Bulls,12.0,0.0,19,United States Grand Prix,Sprint,1,39.0,LAW,9.0,Sprint,,
+HUL,Kick Sauber,13.0,0.0,19,United States Grand Prix,Sprint,1,37.0,BOR,11.0,Sprint,,
+COL,Alpine,14.0,0.0,19,United States Grand Prix,Sprint,1,0.0,GAS,10.0,Sprint,,
+BEA,Haas F1 Team,15.0,0.0,19,United States Grand Prix,Sprint,1,18.0,OCO,16.0,Sprint,,
+OCO,Haas F1 Team,16.0,0.0,19,United States Grand Prix,Sprint,1,28.0,BEA,15.0,Sprint,,
+STR,Aston Martin,17.0,0.0,19,United States Grand Prix,Sprint,1,32.0,ALO,20.0,Sprint,,
+NOR,McLaren,18.0,0.0,19,United States Grand Prix,Sprint,1,314.0,PIA,19.0,Sprint,,
+PIA,McLaren,19.0,0.0,19,United States Grand Prix,Sprint,1,336.0,NOR,18.0,Sprint,,
+ALO,Aston Martin,20.0,0.0,19,United States Grand Prix,Sprint,1,36.0,STR,17.0,Sprint,,
+VER,Red Bull Racing,1.0,25.0,19,United States Grand Prix,Race,2,306.0,TSU,7.0,Ahead,False,TSU · 22 races
+NOR,McLaren,2.0,18.0,19,United States Grand Prix,Race,2,332.0,PIA,5.0,Ahead,False,PIA · 24 races
+LEC,Ferrari,3.0,15.0,19,United States Grand Prix,Race,2,192.0,HAM,4.0,Ahead,False,HAM · 24 races
+HAM,Ferrari,4.0,12.0,19,United States Grand Prix,Race,2,142.0,LEC,3.0,Behind,False,LEC · 24 races
+PIA,McLaren,5.0,10.0,19,United States Grand Prix,Race,2,346.0,NOR,2.0,Behind,False,NOR · 24 races
+RUS,Mercedes,6.0,8.0,19,United States Grand Prix,Race,2,252.0,ANT,13.0,Ahead,False,ANT · 24 races
+TSU,Red Bull Racing,7.0,6.0,19,United States Grand Prix,Race,2,28.0,VER,1.0,Behind,False,VER · 22 races
+HUL,Kick Sauber,8.0,4.0,19,United States Grand Prix,Race,2,41.0,BOR,18.0,Ahead,False,BOR · 24 races
+BEA,Haas F1 Team,9.0,2.0,19,United States Grand Prix,Race,2,20.0,OCO,15.0,Ahead,False,OCO · 24 races
+ALO,Aston Martin,10.0,1.0,19,United States Grand Prix,Race,2,37.0,STR,12.0,Ahead,False,STR · 23 races
+LAW,Racing Bulls,11.0,0.0,19,United States Grand Prix,Race,2,30.0,HAD,16.0,Ahead,False,HAD · 22 races
+STR,Aston Martin,12.0,0.0,19,United States Grand Prix,Race,2,32.0,ALO,10.0,Behind,False,ALO · 23 races
+ANT,Mercedes,13.0,0.0,19,United States Grand Prix,Race,2,89.0,RUS,6.0,Behind,False,RUS · 24 races
+ALB,Williams,14.0,0.0,19,United States Grand Prix,Race,2,73.0,SAI,20.0,Ahead,True,SAI · 24 races
+OCO,Haas F1 Team,15.0,0.0,19,United States Grand Prix,Race,2,28.0,BEA,9.0,Behind,False,BEA · 24 races
+HAD,Racing Bulls,16.0,0.0,19,United States Grand Prix,Race,2,39.0,LAW,11.0,Behind,False,LAW · 22 races
+COL,Alpine,17.0,0.0,19,United States Grand Prix,Race,2,0.0,GAS,19.0,Ahead,False,GAS · 18 races
+BOR,Kick Sauber,18.0,0.0,19,United States Grand Prix,Race,2,18.0,HUL,8.0,Behind,False,HUL · 24 races
+GAS,Alpine,19.0,0.0,19,United States Grand Prix,Race,2,20.0,COL,17.0,Behind,False,COL · 18 races
+SAI,Williams,20.0,0.0,19,United States Grand Prix,Race,2,38.0,ALB,14.0,Behind,True,ALB · 24 races
+NOR,McLaren,1.0,25.0,20,Mexico City Grand Prix,Race,2,357.0,PIA,5.0,Ahead,False,PIA · 24 races
+LEC,Ferrari,2.0,18.0,20,Mexico City Grand Prix,Race,2,210.0,HAM,8.0,Ahead,False,HAM · 24 races
+VER,Red Bull Racing,3.0,15.0,20,Mexico City Grand Prix,Race,2,321.0,TSU,11.0,Ahead,False,TSU · 22 races
+BEA,Haas F1 Team,4.0,12.0,20,Mexico City Grand Prix,Race,2,32.0,OCO,9.0,Ahead,False,OCO · 24 races
+PIA,McLaren,5.0,10.0,20,Mexico City Grand Prix,Race,2,356.0,NOR,1.0,Behind,False,NOR · 24 races
+ANT,Mercedes,6.0,8.0,20,Mexico City Grand Prix,Race,2,97.0,RUS,7.0,Ahead,False,RUS · 24 races
+RUS,Mercedes,7.0,6.0,20,Mexico City Grand Prix,Race,2,258.0,ANT,6.0,Behind,False,ANT · 24 races
+HAM,Ferrari,8.0,4.0,20,Mexico City Grand Prix,Race,2,146.0,LEC,2.0,Behind,False,LEC · 24 races
+OCO,Haas F1 Team,9.0,2.0,20,Mexico City Grand Prix,Race,2,30.0,BEA,4.0,Behind,False,BEA · 24 races
+BOR,Kick Sauber,10.0,1.0,20,Mexico City Grand Prix,Race,2,19.0,HUL,19.0,Ahead,True,HUL · 24 races
+TSU,Red Bull Racing,11.0,0.0,20,Mexico City Grand Prix,Race,2,28.0,VER,3.0,Behind,False,VER · 22 races
+ALB,Williams,12.0,0.0,20,Mexico City Grand Prix,Race,2,73.0,SAI,17.0,Ahead,True,SAI · 24 races
+HAD,Racing Bulls,13.0,0.0,20,Mexico City Grand Prix,Race,2,39.0,LAW,20.0,Ahead,True,LAW · 22 races
+STR,Aston Martin,14.0,0.0,20,Mexico City Grand Prix,Race,2,32.0,ALO,18.0,Ahead,True,ALO · 23 races
+GAS,Alpine,15.0,0.0,20,Mexico City Grand Prix,Race,2,20.0,COL,16.0,Ahead,False,COL · 18 races
+COL,Alpine,16.0,0.0,20,Mexico City Grand Prix,Race,2,0.0,GAS,15.0,Behind,False,GAS · 18 races
+SAI,Williams,17.0,0.0,20,Mexico City Grand Prix,Race,2,38.0,ALB,12.0,Behind,True,ALB · 24 races
+ALO,Aston Martin,18.0,0.0,20,Mexico City Grand Prix,Race,2,37.0,STR,14.0,Behind,True,STR · 23 races
+HUL,Kick Sauber,19.0,0.0,20,Mexico City Grand Prix,Race,2,41.0,BOR,10.0,Behind,True,BOR · 24 races
+LAW,Racing Bulls,20.0,0.0,20,Mexico City Grand Prix,Race,2,30.0,HAD,13.0,Behind,True,HAD · 22 races
+NOR,McLaren,1.0,8.0,21,São Paulo Grand Prix,Sprint,1,365.0,PIA,19.0,Sprint,,
+ANT,Mercedes,2.0,7.0,21,São Paulo Grand Prix,Sprint,1,104.0,RUS,3.0,Sprint,,
+RUS,Mercedes,3.0,6.0,21,São Paulo Grand Prix,Sprint,1,264.0,ANT,2.0,Sprint,,
+VER,Red Bull Racing,4.0,5.0,21,São Paulo Grand Prix,Sprint,1,326.0,TSU,13.0,Sprint,,
+LEC,Ferrari,5.0,4.0,21,São Paulo Grand Prix,Sprint,1,214.0,HAM,7.0,Sprint,,
+ALO,Aston Martin,6.0,3.0,21,São Paulo Grand Prix,Sprint,1,40.0,STR,9.0,Sprint,,
+HAM,Ferrari,7.0,2.0,21,São Paulo Grand Prix,Sprint,1,148.0,LEC,5.0,Sprint,,
+GAS,Alpine,8.0,1.0,21,São Paulo Grand Prix,Sprint,1,21.0,COL,20.0,Sprint,,
+STR,Aston Martin,9.0,0.0,21,São Paulo Grand Prix,Sprint,1,32.0,ALO,6.0,Sprint,,
+HAD,Racing Bulls,10.0,0.0,21,São Paulo Grand Prix,Sprint,1,39.0,LAW,16.0,Sprint,,
+OCO,Haas F1 Team,11.0,0.0,21,São Paulo Grand Prix,Sprint,1,30.0,BEA,12.0,Sprint,,
+BEA,Haas F1 Team,12.0,0.0,21,São Paulo Grand Prix,Sprint,1,32.0,OCO,11.0,Sprint,,
+TSU,Red Bull Racing,13.0,0.0,21,São Paulo Grand Prix,Sprint,1,28.0,VER,4.0,Sprint,,
+SAI,Williams,14.0,0.0,21,São Paulo Grand Prix,Sprint,1,38.0,ALB,17.0,Sprint,,
+HUL,Kick Sauber,15.0,0.0,21,São Paulo Grand Prix,Sprint,1,41.0,BOR,18.0,Sprint,,
+LAW,Racing Bulls,16.0,0.0,21,São Paulo Grand Prix,Sprint,1,30.0,HAD,10.0,Sprint,,
+ALB,Williams,17.0,0.0,21,São Paulo Grand Prix,Sprint,1,73.0,SAI,14.0,Sprint,,
+BOR,Kick Sauber,18.0,0.0,21,São Paulo Grand Prix,Sprint,1,19.0,HUL,15.0,Sprint,,
+PIA,McLaren,19.0,0.0,21,São Paulo Grand Prix,Sprint,1,356.0,NOR,1.0,Sprint,,
+COL,Alpine,20.0,0.0,21,São Paulo Grand Prix,Sprint,1,0.0,GAS,8.0,Sprint,,
+NOR,McLaren,1.0,25.0,21,São Paulo Grand Prix,Race,2,390.0,PIA,5.0,Ahead,False,PIA · 24 races
+ANT,Mercedes,2.0,18.0,21,São Paulo Grand Prix,Race,2,122.0,RUS,4.0,Ahead,False,RUS · 24 races
+VER,Red Bull Racing,3.0,15.0,21,São Paulo Grand Prix,Race,2,341.0,TSU,17.0,Ahead,False,TSU · 22 races
+RUS,Mercedes,4.0,12.0,21,São Paulo Grand Prix,Race,2,276.0,ANT,2.0,Behind,False,ANT · 24 races
+PIA,McLaren,5.0,10.0,21,São Paulo Grand Prix,Race,2,366.0,NOR,1.0,Behind,False,NOR · 24 races
+BEA,Haas F1 Team,6.0,8.0,21,São Paulo Grand Prix,Race,2,40.0,OCO,12.0,Ahead,False,OCO · 24 races
+LAW,Racing Bulls,7.0,6.0,21,São Paulo Grand Prix,Race,2,36.0,HAD,8.0,Ahead,False,HAD · 22 races
+HAD,Racing Bulls,8.0,4.0,21,São Paulo Grand Prix,Race,2,43.0,LAW,7.0,Behind,False,LAW · 22 races
+HUL,Kick Sauber,9.0,2.0,21,São Paulo Grand Prix,Race,2,43.0,BOR,20.0,Ahead,True,BOR · 24 races
+GAS,Alpine,10.0,1.0,21,São Paulo Grand Prix,Race,2,22.0,COL,15.0,Ahead,False,COL · 18 races
+ALB,Williams,11.0,0.0,21,São Paulo Grand Prix,Race,2,73.0,SAI,13.0,Ahead,False,SAI · 24 races
+OCO,Haas F1 Team,12.0,0.0,21,São Paulo Grand Prix,Race,2,30.0,BEA,6.0,Behind,False,BEA · 24 races
+SAI,Williams,13.0,0.0,21,São Paulo Grand Prix,Race,2,38.0,ALB,11.0,Behind,False,ALB · 24 races
+ALO,Aston Martin,14.0,0.0,21,São Paulo Grand Prix,Race,2,40.0,STR,16.0,Ahead,False,STR · 23 races
+COL,Alpine,15.0,0.0,21,São Paulo Grand Prix,Race,2,0.0,GAS,10.0,Behind,False,GAS · 18 races
+STR,Aston Martin,16.0,0.0,21,São Paulo Grand Prix,Race,2,32.0,ALO,14.0,Behind,False,ALO · 23 races
+TSU,Red Bull Racing,17.0,0.0,21,São Paulo Grand Prix,Race,2,28.0,VER,3.0,Behind,False,VER · 22 races
+HAM,Ferrari,18.0,0.0,21,São Paulo Grand Prix,Race,2,148.0,LEC,19.0,No contest,True,LEC · 24 races
+LEC,Ferrari,19.0,0.0,21,São Paulo Grand Prix,Race,2,214.0,HAM,18.0,No contest,True,HAM · 24 races
+BOR,Kick Sauber,20.0,0.0,21,São Paulo Grand Prix,Race,2,19.0,HUL,9.0,Behind,True,HUL · 24 races
+VER,Red Bull Racing,1.0,25.0,22,Las Vegas Grand Prix,Race,2,366.0,TSU,12.0,Ahead,False,TSU · 22 races
+RUS,Mercedes,2.0,18.0,22,Las Vegas Grand Prix,Race,2,294.0,ANT,3.0,Ahead,False,ANT · 24 races
+ANT,Mercedes,3.0,15.0,22,Las Vegas Grand Prix,Race,2,137.0,RUS,2.0,Behind,False,RUS · 24 races
+LEC,Ferrari,4.0,12.0,22,Las Vegas Grand Prix,Race,2,226.0,HAM,8.0,Ahead,False,HAM · 24 races
+SAI,Williams,5.0,10.0,22,Las Vegas Grand Prix,Race,2,48.0,ALB,16.0,Ahead,True,ALB · 24 races
+HAD,Racing Bulls,6.0,8.0,22,Las Vegas Grand Prix,Race,2,51.0,LAW,14.0,Ahead,False,LAW · 22 races
+HUL,Kick Sauber,7.0,6.0,22,Las Vegas Grand Prix,Race,2,49.0,BOR,17.0,Ahead,True,BOR · 24 races
+HAM,Ferrari,8.0,4.0,22,Las Vegas Grand Prix,Race,2,152.0,LEC,4.0,Behind,False,LEC · 24 races
+OCO,Haas F1 Team,9.0,2.0,22,Las Vegas Grand Prix,Race,2,32.0,BEA,10.0,Ahead,False,BEA · 24 races
+BEA,Haas F1 Team,10.0,1.0,22,Las Vegas Grand Prix,Race,2,41.0,OCO,9.0,Behind,False,OCO · 24 races
+ALO,Aston Martin,11.0,0.0,22,Las Vegas Grand Prix,Race,2,40.0,STR,18.0,Ahead,True,STR · 23 races
+TSU,Red Bull Racing,12.0,0.0,22,Las Vegas Grand Prix,Race,2,28.0,VER,1.0,Behind,False,VER · 22 races
+GAS,Alpine,13.0,0.0,22,Las Vegas Grand Prix,Race,2,22.0,COL,15.0,Ahead,False,COL · 18 races
+LAW,Racing Bulls,14.0,0.0,22,Las Vegas Grand Prix,Race,2,36.0,HAD,6.0,Behind,False,HAD · 22 races
+COL,Alpine,15.0,0.0,22,Las Vegas Grand Prix,Race,2,0.0,GAS,13.0,Behind,False,GAS · 18 races
+ALB,Williams,16.0,0.0,22,Las Vegas Grand Prix,Race,2,73.0,SAI,5.0,Behind,True,SAI · 24 races
+BOR,Kick Sauber,17.0,0.0,22,Las Vegas Grand Prix,Race,2,19.0,HUL,7.0,Behind,True,HUL · 24 races
+STR,Aston Martin,18.0,0.0,22,Las Vegas Grand Prix,Race,2,32.0,ALO,11.0,Behind,True,ALO · 23 races
+NOR,McLaren,19.0,0.0,22,Las Vegas Grand Prix,Race,2,390.0,PIA,20.0,No contest,False,PIA · 24 races
+PIA,McLaren,20.0,0.0,22,Las Vegas Grand Prix,Race,2,366.0,NOR,19.0,No contest,False,NOR · 24 races
+PIA,McLaren,1.0,8.0,23,Qatar Grand Prix,Sprint,1,374.0,NOR,3.0,Sprint,,
+RUS,Mercedes,2.0,7.0,23,Qatar Grand Prix,Sprint,1,301.0,ANT,6.0,Sprint,,
+NOR,McLaren,3.0,6.0,23,Qatar Grand Prix,Sprint,1,396.0,PIA,1.0,Sprint,,
+VER,Red Bull Racing,4.0,5.0,23,Qatar Grand Prix,Sprint,1,371.0,TSU,5.0,Sprint,,
+TSU,Red Bull Racing,5.0,4.0,23,Qatar Grand Prix,Sprint,1,32.0,VER,4.0,Sprint,,
+ANT,Mercedes,6.0,3.0,23,Qatar Grand Prix,Sprint,1,140.0,RUS,2.0,Sprint,,
+ALO,Aston Martin,7.0,2.0,23,Qatar Grand Prix,Sprint,1,42.0,STR,19.0,Sprint,,
+SAI,Williams,8.0,1.0,23,Qatar Grand Prix,Sprint,1,49.0,ALB,10.0,Sprint,,
+HAD,Racing Bulls,9.0,0.0,23,Qatar Grand Prix,Sprint,1,51.0,LAW,14.0,Sprint,,
+ALB,Williams,10.0,0.0,23,Qatar Grand Prix,Sprint,1,73.0,SAI,8.0,Sprint,,
+BOR,Kick Sauber,11.0,0.0,23,Qatar Grand Prix,Sprint,1,19.0,HUL,16.0,Sprint,,
+BEA,Haas F1 Team,12.0,0.0,23,Qatar Grand Prix,Sprint,1,41.0,OCO,15.0,Sprint,,
+LEC,Ferrari,13.0,0.0,23,Qatar Grand Prix,Sprint,1,226.0,HAM,17.0,Sprint,,
+LAW,Racing Bulls,14.0,0.0,23,Qatar Grand Prix,Sprint,1,36.0,HAD,9.0,Sprint,,
+OCO,Haas F1 Team,15.0,0.0,23,Qatar Grand Prix,Sprint,1,32.0,BEA,12.0,Sprint,,
+HUL,Kick Sauber,16.0,0.0,23,Qatar Grand Prix,Sprint,1,49.0,BOR,11.0,Sprint,,
+HAM,Ferrari,17.0,0.0,23,Qatar Grand Prix,Sprint,1,152.0,LEC,13.0,Sprint,,
+GAS,Alpine,18.0,0.0,23,Qatar Grand Prix,Sprint,1,22.0,COL,20.0,Sprint,,
+STR,Aston Martin,19.0,0.0,23,Qatar Grand Prix,Sprint,1,32.0,ALO,7.0,Sprint,,
+COL,Alpine,20.0,0.0,23,Qatar Grand Prix,Sprint,1,0.0,GAS,18.0,Sprint,,
+VER,Red Bull Racing,1.0,25.0,23,Qatar Grand Prix,Race,2,396.0,TSU,10.0,Ahead,False,TSU · 22 races
+PIA,McLaren,2.0,18.0,23,Qatar Grand Prix,Race,2,392.0,NOR,4.0,Ahead,False,NOR · 24 races
+SAI,Williams,3.0,15.0,23,Qatar Grand Prix,Race,2,64.0,ALB,11.0,Ahead,False,ALB · 24 races
+NOR,McLaren,4.0,12.0,23,Qatar Grand Prix,Race,2,408.0,PIA,2.0,Behind,False,PIA · 24 races
+ANT,Mercedes,5.0,10.0,23,Qatar Grand Prix,Race,2,150.0,RUS,6.0,Ahead,False,RUS · 24 races
+RUS,Mercedes,6.0,8.0,23,Qatar Grand Prix,Race,2,309.0,ANT,5.0,Behind,False,ANT · 24 races
+ALO,Aston Martin,7.0,6.0,23,Qatar Grand Prix,Race,2,48.0,STR,17.0,Ahead,True,STR · 23 races
+LEC,Ferrari,8.0,4.0,23,Qatar Grand Prix,Race,2,230.0,HAM,12.0,Ahead,False,HAM · 24 races
+LAW,Racing Bulls,9.0,2.0,23,Qatar Grand Prix,Race,2,38.0,HAD,18.0,Ahead,True,HAD · 22 races
+TSU,Red Bull Racing,10.0,1.0,23,Qatar Grand Prix,Race,2,33.0,VER,1.0,Behind,False,VER · 22 races
+ALB,Williams,11.0,0.0,23,Qatar Grand Prix,Race,2,73.0,SAI,3.0,Behind,False,SAI · 24 races
+HAM,Ferrari,12.0,0.0,23,Qatar Grand Prix,Race,2,152.0,LEC,8.0,Behind,False,LEC · 24 races
+BOR,Kick Sauber,13.0,0.0,23,Qatar Grand Prix,Race,2,19.0,HUL,20.0,Ahead,True,HUL · 24 races
+COL,Alpine,14.0,0.0,23,Qatar Grand Prix,Race,2,0.0,GAS,16.0,Ahead,False,GAS · 18 races
+OCO,Haas F1 Team,15.0,0.0,23,Qatar Grand Prix,Race,2,32.0,BEA,19.0,Ahead,True,BEA · 24 races
+GAS,Alpine,16.0,0.0,23,Qatar Grand Prix,Race,2,22.0,COL,14.0,Behind,False,COL · 18 races
+STR,Aston Martin,17.0,0.0,23,Qatar Grand Prix,Race,2,32.0,ALO,7.0,Behind,True,ALO · 23 races
+HAD,Racing Bulls,18.0,0.0,23,Qatar Grand Prix,Race,2,51.0,LAW,9.0,Behind,True,LAW · 22 races
+BEA,Haas F1 Team,19.0,0.0,23,Qatar Grand Prix,Race,2,41.0,OCO,15.0,Behind,True,OCO · 24 races
+HUL,Kick Sauber,20.0,0.0,23,Qatar Grand Prix,Race,2,49.0,BOR,13.0,Behind,True,BOR · 24 races
+VER,Red Bull Racing,1.0,25.0,24,Abu Dhabi Grand Prix,Race,2,421.0,TSU,14.0,Ahead,False,TSU · 22 races
+PIA,McLaren,2.0,18.0,24,Abu Dhabi Grand Prix,Race,2,410.0,NOR,3.0,Ahead,False,NOR · 24 races
+NOR,McLaren,3.0,15.0,24,Abu Dhabi Grand Prix,Race,2,423.0,PIA,2.0,Behind,False,PIA · 24 races
+LEC,Ferrari,4.0,12.0,24,Abu Dhabi Grand Prix,Race,2,242.0,HAM,8.0,Ahead,False,HAM · 24 races
+RUS,Mercedes,5.0,10.0,24,Abu Dhabi Grand Prix,Race,2,319.0,ANT,15.0,Ahead,False,ANT · 24 races
+ALO,Aston Martin,6.0,8.0,24,Abu Dhabi Grand Prix,Race,2,56.0,STR,10.0,Ahead,False,STR · 23 races
+OCO,Haas F1 Team,7.0,6.0,24,Abu Dhabi Grand Prix,Race,2,38.0,BEA,12.0,Ahead,False,BEA · 24 races
+HAM,Ferrari,8.0,4.0,24,Abu Dhabi Grand Prix,Race,2,156.0,LEC,4.0,Behind,False,LEC · 24 races
+HUL,Kick Sauber,9.0,2.0,24,Abu Dhabi Grand Prix,Race,2,51.0,BOR,11.0,Ahead,False,BOR · 24 races
+STR,Aston Martin,10.0,1.0,24,Abu Dhabi Grand Prix,Race,2,33.0,ALO,6.0,Behind,False,ALO · 23 races
+BOR,Kick Sauber,11.0,0.0,24,Abu Dhabi Grand Prix,Race,2,19.0,HUL,9.0,Behind,False,HUL · 24 races
+BEA,Haas F1 Team,12.0,0.0,24,Abu Dhabi Grand Prix,Race,2,41.0,OCO,7.0,Behind,False,OCO · 24 races
+SAI,Williams,13.0,0.0,24,Abu Dhabi Grand Prix,Race,2,64.0,ALB,16.0,Ahead,False,ALB · 24 races
+TSU,Red Bull Racing,14.0,0.0,24,Abu Dhabi Grand Prix,Race,2,33.0,VER,1.0,Behind,False,VER · 22 races
+ANT,Mercedes,15.0,0.0,24,Abu Dhabi Grand Prix,Race,2,150.0,RUS,5.0,Behind,False,RUS · 24 races
+ALB,Williams,16.0,0.0,24,Abu Dhabi Grand Prix,Race,2,73.0,SAI,13.0,Behind,False,SAI · 24 races
+HAD,Racing Bulls,17.0,0.0,24,Abu Dhabi Grand Prix,Race,2,51.0,LAW,18.0,Ahead,False,LAW · 22 races
+LAW,Racing Bulls,18.0,0.0,24,Abu Dhabi Grand Prix,Race,2,38.0,HAD,17.0,Behind,False,HAD · 22 races
+GAS,Alpine,19.0,0.0,24,Abu Dhabi Grand Prix,Race,2,22.0,COL,20.0,Ahead,False,COL · 18 races
+COL,Alpine,20.0,0.0,24,Abu Dhabi Grand Prix,Race,2,0.0,GAS,19.0,Behind,False,GAS · 18 races
